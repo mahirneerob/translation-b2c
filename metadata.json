@@ -1,0 +1,7 @@
+{
+  "name": "EduLink Live Translator",
+  "description": "A professional real-time English-to-Chinese educational translator designed for teachers, featuring live audio transcription, translation, and TTS capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
